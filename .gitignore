@@ -1,0 +1,13 @@
+.env
+.env.*
+*.log
+error_log
+*.sql
+*.zip
+*.local.php
+uploads/
+storage/
+backups/
+vendor/
+node_modules/
+private/
